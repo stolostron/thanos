@@ -281,7 +281,7 @@ replace (
 	// Override due to https://github.com/weaveworks/common/issues/239
 	// Patched for CVE-2026-157242: backport of security fixes from v1.82.1
 	// onto v1.57.2 (HTTP/2 Rapid Reset bypass, xDS RBAC bypass and panic).
-	google.golang.org/grpc => github.com/redhat-chai-bot/stolostron_grpc-go v1.57.2-patch-2
+	google.golang.org/grpc => github.com/stolostron/grpc-go v1.57.2-patch-2
 
 	// Overriding to use latest commit.
 	gopkg.in/alecthomas/kingpin.v2 => github.com/alecthomas/kingpin v1.3.8-0.20210301060133-17f40c25f497
