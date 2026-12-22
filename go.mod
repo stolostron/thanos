@@ -279,7 +279,9 @@ replace (
 	github.com/vimeo/galaxycache => github.com/thanos-community/galaxycache v0.0.0-20211122094458-3a32041a1f1e
 
 	// Override due to https://github.com/weaveworks/common/issues/239
-	google.golang.org/grpc => google.golang.org/grpc v1.57.2
+	// Patched for CVE-2026-157242: backport of security fixes from v1.82.1
+	// onto v1.57.2 (HTTP/2 Rapid Reset bypass, xDS RBAC bypass and panic).
+	google.golang.org/grpc => github.com/redhat-chai-bot/stolostron_grpc-go v1.57.2-patch-2
 
 	// Overriding to use latest commit.
 	gopkg.in/alecthomas/kingpin.v2 => github.com/alecthomas/kingpin v1.3.8-0.20210301060133-17f40c25f497
